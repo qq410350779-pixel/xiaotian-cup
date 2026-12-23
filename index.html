@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0e14" />
+  <meta name="description" content="《我爱小田杯2.0》赛事积分总看板、5v5比赛明细、25位运动员介绍与小田评语、罗技GPW4及奖金池奖品一览、赛事规则。" />
+  <meta property="og:title" content="《我爱小田杯2.0》积分总看板 & 赛事信息站" />
+  <meta property="og:description" content="实时查看积分排行、奖金池分配、单场5v5战报、运动员评语与赛事规则" />
+  <meta property="og:image" content="assets/avatars/player_2.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>《我爱小田杯2.0》赛事信息与积分总看板</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Top Broadcast Header -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-emblem" aria-hidden="true">田</div>
+        <div>
+          <div class="brand-title-row">
+            <h1 class="brand-title" id="eventTitle">我爱小田杯 2.0</h1>
+            <span class="sheet-badge">● 赛事信息站</span>
+          </div>
+          <div class="brand-meta">
+            <span>最新赛日：<strong id="metaDate" class="num">2026-12-22</strong></span>
+            <span class="dot-sep">|</span>
+            <span>同步时间：<strong id="metaSyncedAt" class="num">-</strong></span>
+            <span class="dot-sep">|</span>
+            <span>单分价值：<strong id="metaPointVal" class="num">¥123.18</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="btn" id="sourceDocLink" href="https://docs.qq.com/sheet/DRVV1d3FuakpSTFBr" target="_blank" rel="noopener noreferrer">
+          ↗ 原腾讯文档
+        </a>
+        <button class="btn" id="btnExportCsv" type="button">⬇ 导出 CSV</button>
+        <button class="btn btn-primary" id="btnSyncModal" type="button">🔄 同步 / 数据</button>
+        <button class="btn" id="btnTheme" type="button" title="切换深色/浅色主题">☀ 浅色</button>
+      </div>
+    </header>
+
+    <!-- Primary Multi-Page Navigation -->
+    <nav class="main-nav" id="mainNav" aria-label="站点主导航">
+      <a class="nav-tab active" href="#scoreboard" data-page="scoreboard">
+        <span class="nav-ico">📊</span>
+        <span class="nav-label">积分总看板</span>
+        <span class="nav-label-short">看板</span>
+        <span class="nav-count num" id="navCountScoreboard">25</span>
+      </a>
+      <a class="nav-tab" href="#matches" data-page="matches">
+        <span class="nav-ico">⚔️</span>
+        <span class="nav-label">比赛明细</span>
+        <span class="nav-label-short">明细</span>
+        <span class="nav-count num" id="navCountMatches">3</span>
+      </a>
+      <a class="nav-tab" href="#players" data-page="players">
+        <span class="nav-ico">🧑‍💻</span>
+        <span class="nav-label">运动员介绍</span>
+        <span class="nav-label-short">选手</span>
+        <span class="nav-count num" id="navCountPlayers">25</span>
+      </a>
+      <a class="nav-tab" href="#prizes" data-page="prizes">
+        <span class="nav-ico">🎁</span>
+        <span class="nav-label">奖品一览</span>
+        <span class="nav-label-short">奖品</span>
+        <span class="nav-count num" id="navCountPrizes">5</span>
+      </a>
+      <a class="nav-tab" href="#rules" data-page="rules">
+        <span class="nav-ico">📜</span>
+        <span class="nav-label">赛事规则</span>
+        <span class="nav-label-short">规则</span>
+        <span class="nav-count num" id="navCountRules">5</span>
+      </a>
+    </nav>
+
+    <!-- ==================== PAGE 1: 积分总看板 ==================== -->
+    <main class="page-view active" id="page-scoreboard" data-page-view="scoreboard">
+      <section class="kpi-grid" id="kpiGrid" aria-label="核心概览指标"></section>
+
+      <section class="spotlight-section">
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">🏆 积分领跑榜 Top 4</h2>
+            <span class="panel-sub">点击卡片查看个人战绩与评语</span>
+          </div>
+          <div class="podium-grid" id="podiumGrid"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">✨ 赛事荣誉榜单</h2>
+            <span class="panel-sub">基于当前累计数据实时评选</span>
+          </div>
+          <div class="honors-grid" id="honorsGrid"></div>
+        </div>
+      </section>
+
+      <section class="charts-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">📊 已出战选手积分与奖金分布</h2>
+            <span class="panel-sub">正分分红 / 负分扣减（悬停查看详情）</span>
+          </div>
+          <div class="chart-box" id="scoreChartBox"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">🎯 KDA 与胜率表现象限</h2>
+            <span class="panel-sub">仅统计已出战选手（虚线为均值参考）</span>
+          </div>
+          <div class="chart-box" id="kdaChartBox"></div>
+        </div>
+      </section>
+
+      <section class="table-panel">
+        <div class="table-toolbar">
+          <div class="toolbar-left">
+            <div class="segmented" role="tablist" aria-label="表格视图切换">
+              <button class="seg-btn active" data-view="overview" role="tab" aria-selected="true">总览看板</button>
+              <button class="seg-btn" data-view="full" role="tab" aria-selected="false">完整字段（原表全列）</button>
+              <button class="seg-btn" data-view="daily" role="tab" aria-selected="false">分日得分</button>
+            </div>
+            <label id="toggleFutureDaysWrap" style="display:none; font-size:12.5px; color:var(--text-secondary); cursor:pointer; user-select:none;">
+              <input type="checkbox" id="toggleFutureDays" style="vertical-align:middle; margin-right:4px;" />
+              显示预留赛日（Day 1 ~ 30）
+            </label>
+          </div>
+
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="搜索简称、微信群名或序号..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="filter-pills" id="filterPills"></div>
+
+        <div class="table-wrap">
+          <table class="board-table" id="boardTable">
+            <thead id="tableHead"></thead>
+            <tbody id="tableBody"></tbody>
+            <tfoot id="tableFoot"></tfoot>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== PAGE 2: 比赛明细 ==================== -->
+    <section class="page-view" id="page-matches" data-page-view="matches">
+      <div class="page-toolbar-card">
+        <div class="toolbar-left">
+          <span style="font-weight:700; font-size:14px;">选择比赛日：</span>
+          <div class="day-pills" id="matchDayPills"></div>
+        </div>
+        <div class="segmented" id="matchSubTabs">
+          <button class="seg-btn active" data-match-sub="games" type="button">⚔️ 单场 5v5 战报</button>
+          <button class="seg-btn" data-match-sub="summary" type="button">📋 当日选手汇总</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="matchDayKpiGrid"></div>
+      <div id="matchGamesContainer"></div>
+      <div id="matchSummaryContainer" style="display:none;"></div>
+    </section>
+
+    <!-- ==================== PAGE 3: 运动员介绍 ==================== -->
+    <section class="page-view" id="page-players" data-page-view="players">
+      <div class="page-toolbar-card">
+        <div class="toolbar-left" id="rosterFilterPills"></div>
+        <div class="toolbar-right">
+          <select id="rosterSortSelect" class="select-input" aria-label="排序方式">
+            <option value="id">按原表序号 (#1~#25)</option>
+            <option value="rank">按当前积分排名</option>
+            <option value="kda">按 KDA 降序</option>
+            <option value="matches">按参赛场次降序</option>
+          </select>
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="rosterSearchInput" placeholder="搜索姓名或小田评语关键词..." autocomplete="off" />
+          </div>
+        </div>
+      </div>
+
+      <div class="roster-grid" id="rosterGrid"></div>
+    </section>
+
+    <!-- ==================== PAGE 4: 奖品一览 ==================== -->
+    <section class="page-view" id="page-prizes" data-page-view="prizes">
+      <div class="kpi-grid" id="prizesKpiGrid"></div>
+
+      <div class="prizes-layout">
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">🎁 官方奖品清单（原表同步）</h2>
+            <span class="panel-sub">现金按积分权重结算 · 实物按活跃度发放</span>
+          </div>
+          <div class="prize-cards-list" id="prizeCardsList"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">🏃 罗技 GPW4 活跃度冲刺榜</h2>
+            <span class="panel-sub">达标条件：前10名 · 参赛≥20把且赛日≥15天</span>
+          </div>
+          <div id="gpwProgressList"></div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:14px;">
+        <div class="panel-header">
+          <h2 class="panel-title">💰 现金奖金池赞助与实时分配预览</h2>
+          <span class="panel-sub">按当前净总分实时测算每位选手预计结算金额</span>
+        </div>
+        <div id="cashPoolBreakdown"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: 赛事规则 ==================== -->
+    <section class="page-view" id="page-rules" data-page-view="rules">
+      <div class="panel" style="margin-bottom:14px;">
+        <div class="panel-header">
+          <h2 class="panel-title">⚡ 核心积分规则速查</h2>
+          <span class="panel-sub">一图看懂加分、双倍与扣分红线</span>
+        </div>
+        <div class="rule-quick-grid" id="ruleQuickGrid"></div>
+      </div>
+
+      <div class="page-toolbar-card" style="margin-bottom:14px;">
+        <div class="toolbar-left" id="ruleJumpPills"></div>
+      </div>
+
+      <div class="rules-sections" id="rulesSections"></div>
+      <div class="disclaimer-box" id="rulesDisclaimer"></div>
+    </section>
+
+    <footer class="footer-note">
+      数据来源：<a href="https://docs.qq.com/sheet/DRVV1d3FuakpSTFBr" target="_blank" rel="noopener noreferrer">《我爱小田杯2.0》信息大全指北</a> ·
+      包含「积分总看板」「比赛明细」「运动员介绍」「奖品一览」「赛事规则」全量内容 · 双击 <code>一键同步数据.bat</code> 即可自动拉取最新数据
+    </footer>
+  </div>
+
+  <!-- Hover Tooltip for SVG Charts -->
+  <div class="chart-tooltip" id="chartTooltip"></div>
+
+  <!-- Player Detail Modal -->
+  <div class="modal-backdrop" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="playerModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-head">
+        <div class="detail-profile" id="playerModalHeader"></div>
+        <button class="modal-close" id="closePlayerModal" type="button" aria-label="关闭">×</button>
+      </div>
+      <div id="playerModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Sync & Data Modal -->
+  <div class="modal-backdrop" id="syncModal" role="dialog" aria-modal="true" aria-labelledby="syncModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-head">
+        <h2 class="panel-title" id="syncModalTitle" style="margin:0;">🔄 一键同步与数据管理</h2>
+        <button class="modal-close" id="closeSyncModal" type="button" aria-label="关闭">×</button>
+      </div>
+
+      <div class="segmented" id="syncModalTabs" style="margin-bottom:14px;">
+        <button class="seg-btn active" data-sync-tab="guide" type="button">🚀 一键同步腾讯文档</button>
+        <button class="seg-btn" data-sync-tab="json" type="button">✎ 手动编辑 / 导入 JSON</button>
+      </div>
+
+      <div id="syncTabGuide">
+        <div class="sync-info-card">
+          <div class="sync-info-row"><span>数据源文档</span><a href="https://docs.qq.com/sheet/DRVV1d3FuakpSTFBr" target="_blank" rel="noopener noreferrer" style="color:var(--brand-amber);">《我爱小田杯2.0》信息大全指北 ↗</a></div>
+          <div class="sync-info-row"><span>最近同步时间</span><strong class="num" id="modalSyncedAt">-</strong></div>
+          <div class="sync-info-row"><span>已同步模块</span><strong id="modalSyncStats">-</strong></div>
+        </div>
+
+        <div class="sync-steps-box">
+          <div style="font-weight:700; margin-bottom:8px;">如何一键拉取腾讯文档最新数据：</div>
+          <ol style="margin:0; padding-left:20px; color:var(--text-secondary); display:flex; flex-direction:column; gap:6px; font-size:13px;">
+            <li>打开项目目录 <code>D:\projects\xiaotian-cup-scoreboard\</code>，直接双击运行 <strong><code>一键同步数据.bat</code></strong>。</li>
+            <li>脚本会自动拉取「积分总看板」「规则」「奖品一览」「运动员介绍」及所有新增比赛日（如 <code>12.28</code>、<code>12.29</code> 等）并补全缺失头像，约 2~3 秒完成。</li>
+            <li>同步完成后点击下方 <strong>「刷新页面加载最新数据」</strong>（或按 <code>F5</code>）即可看到最新战绩。</li>
+          </ol>
+          <div style="margin-top:12px;">
+            <div style="font-size:12px; color:var(--text-muted); margin-bottom:4px;">或者在 PowerShell 中执行：</div>
+            <div class="cmd-box">
+              <code id="syncCmdText">powershell -NoProfile -ExecutionPolicy Bypass -File "D:\projects\xiaotian-cup-scoreboard\sync.ps1"</code>
+              <button class="btn" id="btnCopySyncCmd" type="button" style="padding:4px 10px; font-size:12px;">复制</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:14px; flex-wrap:wrap;">
+          <button class="btn" id="btnClearOverride" type="button">↺ 清除本地缓存并读取最新 data.js</button>
+          <button class="btn btn-primary" id="btnReloadPage" type="button">↻ 刷新页面</button>
+        </div>
+      </div>
+
+      <div id="syncTabJson" style="display:none;">
+        <p style="margin:0 0 10px; font-size:12.5px; color:var(--text-secondary);">
+          可直接编辑下方全站 JSON 数据并保存至浏览器本地存储（注意：如果使用了 <code>一键同步数据.bat</code> 更新 <code>data.js</code>，请点击“清除本地缓存”以优先读取文件最新数据）。
+        </p>
+        <textarea class="json-textarea" id="jsonEditor" spellcheck="false"></textarea>
+        <div id="jsonError" style="color:var(--neg); font-size:12px; margin-top:6px; min-height:18px;"></div>
+        <div style="display:flex; justify-content:space-between; gap:8px; margin-top:10px; flex-wrap:wrap;">
+          <button class="btn" id="btnResetData" type="button">↺ 恢复文件数据</button>
+          <div style="display:flex; gap:8px;">
+            <button class="btn" id="btnDownloadJson" type="button">⬇ 导出 JSON</button>
+            <button class="btn btn-primary" id="btnSaveJson" type="button">保存并刷新</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

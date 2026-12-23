@@ -1,0 +1,73 @@
+name: 同步腾讯文档并部署 GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # 每 30 分钟自动同步一次腾讯文档最新战绩（若无数据变更则跳过提交）
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-sync"
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync latest data from Tencent Docs
+        env:
+          TENCENT_DOC_ID: DRVV1d3FuakpSTFBr
+        run: python3 scripts/sync_tencent_docs.py
+
+      - name: Commit updated data if changed
+        run: |
+          if [ -n "$(git status --porcelain data.js data.json assets/avatars)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data.js data.json assets/avatars
+            git commit -m "chore: auto sync Tencent Docs scoreboard data"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Prepare static site artifact
+        run: |
+          mkdir -p _site
+          cp index.html styles.css app.js data.js data.json _site/
+          cp -r assets _site/
+          touch _site/.nojekyll
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    needs: sync-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
