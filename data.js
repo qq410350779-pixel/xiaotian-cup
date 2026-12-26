@@ -1,6 +1,6 @@
 // 《我爱小田杯2.0》全站数据（自动从腾讯文档同步生成）
 // 来源：https://docs.qq.com/sheet/DRVV1d3FuakpSTFBr
-// 同步时间：2026-12-25 17:15:03
+// 同步时间：2026-12-26 14:45:39
 
 window.TOURNAMENT_DATA = {
   "meta": {
@@ -10,20 +10,21 @@ window.TOURNAMENT_DATA = {
     "docId": "DRVV1d3FuakpSTFBr",
     "sourceUrl": "https://docs.qq.com/sheet/DRVV1d3FuakpSTFBr",
     "sheetName": "积分总看板",
-    "latestDate": "2026-12-24",
-    "syncedAt": "2026-12-25 17:15:03",
+    "latestDate": "2026-12-25",
+    "syncedAt": "2026-12-26 14:45:39",
     "prizePool": 1355.0,
     "totalSponsor": 1355.0,
     "totalPrize": 1355.0,
-    "totalNetScore": 16.0,
+    "totalNetScore": 24.0,
     "activeMatchDays": [
       "12.22",
-      "12.24"
+      "12.24",
+      "12.25"
     ],
     "plannedMatchDays": [
       "12.22",
       "12.24",
-      "Day2",
+      "12.25",
       "Day3",
       "Day4",
       "Day5",
@@ -61,30 +62,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "谦逊的SB",
       "shortName": "神/番禺好",
       "bio": "15000分，全英雄绝活",
-      "winRate": 1.0,
-      "prize": 423.4375,
+      "winRate": 0.8,
+      "prize": 395.20833333333337,
       "sponsor": 0.0,
-      "profit": 423.4375,
-      "totalScore": 5.0,
-      "matchScore": 5.0,
+      "profit": 395.20833333333337,
+      "totalScore": 7.0,
+      "matchScore": 7.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 3,
-      "wins": 3,
-      "losses": 0,
+      "matches": 5,
+      "wins": 4,
+      "losses": 1,
       "rampages": 0,
-      "doubles": 2,
-      "doubleSuccessRate": 2.0,
-      "scoreEfficiency": 1.6666666666666667,
-      "kills": 40,
-      "deaths": 12,
-      "assists": 54,
-      "kda": 7.833333333333333,
+      "doubles": 3,
+      "doubleSuccessRate": 3.0,
+      "scoreEfficiency": 1.4,
+      "kills": 58,
+      "deaths": 18,
+      "assists": 68,
+      "kda": 7.0,
       "dailyScores": {
         "12.22": 3.0,
-        "12.24": 2.0
+        "12.24": 2.0,
+        "12.25": 2.0
       },
-      "activeDays": 2
+      "activeDays": 3
     },
     {
       "id": 2,
@@ -92,30 +94,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "Sheldon",
       "shortName": "小田",
       "bio": "全世界最爱田曦薇的1/4/5选手",
-      "winRate": 0.3333333333333333,
-      "prize": 169.375,
+      "winRate": 0.4,
+      "prize": 112.91666666666666,
       "sponsor": 0.0,
-      "profit": 169.375,
+      "profit": 112.91666666666666,
       "totalScore": 2.0,
       "matchScore": 2.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 3,
-      "wins": 1,
-      "losses": 2,
+      "matches": 5,
+      "wins": 2,
+      "losses": 3,
       "rampages": 0,
-      "doubles": 1,
+      "doubles": 2,
       "doubleSuccessRate": 1.0,
-      "scoreEfficiency": 0.6666666666666666,
-      "kills": 30,
-      "deaths": 27,
-      "assists": 48,
-      "kda": 2.888888888888889,
+      "scoreEfficiency": 0.4,
+      "kills": 41,
+      "deaths": 42,
+      "assists": 84,
+      "kda": 2.9761904761904763,
       "dailyScores": {
         "12.22": 2.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
-      "activeDays": 2
+      "activeDays": 3
     },
     {
       "id": 17,
@@ -124,9 +127,9 @@ window.TOURNAMENT_DATA = {
       "shortName": "语语",
       "bio": "第一届胜率（）第一！",
       "winRate": 1.0,
-      "prize": 169.375,
+      "prize": 112.91666666666666,
       "sponsor": 0.0,
-      "profit": 169.375,
+      "profit": 112.91666666666666,
       "totalScore": 2.0,
       "matchScore": 2.0,
       "win4Plus1": 0.0,
@@ -144,7 +147,8 @@ window.TOURNAMENT_DATA = {
       "kda": 6.285714285714286,
       "dailyScores": {
         "12.22": 2.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 1
     },
@@ -155,9 +159,9 @@ window.TOURNAMENT_DATA = {
       "shortName": "仔仔",
       "bio": "Wings领队，多的不用说了吧，3/4/5",
       "winRate": 1.0,
-      "prize": 169.375,
+      "prize": 112.91666666666666,
       "sponsor": 0.0,
-      "profit": 169.375,
+      "profit": 112.91666666666666,
       "totalScore": 2.0,
       "matchScore": 2.0,
       "win4Plus1": 0.0,
@@ -175,7 +179,8 @@ window.TOURNAMENT_DATA = {
       "kda": 3.7,
       "dailyScores": {
         "12.22": 2.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 1
     },
@@ -185,30 +190,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "LOUIEL🧸",
       "shortName": "lvlv",
       "bio": "8500火系宝可梦训练师，凤凰火猫老奶奶",
-      "winRate": 0.75,
-      "prize": 254.0625,
+      "winRate": 0.6666666666666666,
+      "prize": 169.375,
       "sponsor": 1000.0,
-      "profit": -745.9375,
+      "profit": -830.625,
       "totalScore": 3.0,
       "matchScore": 3.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 4,
-      "wins": 3,
-      "losses": 1,
+      "matches": 6,
+      "wins": 4,
+      "losses": 2,
       "rampages": 0,
-      "doubles": 2,
+      "doubles": 3,
       "doubleSuccessRate": 1.0,
-      "scoreEfficiency": 0.75,
-      "kills": 39,
-      "deaths": 29,
-      "assists": 79,
-      "kda": 4.068965517241379,
+      "scoreEfficiency": 0.5,
+      "kills": 46,
+      "deaths": 49,
+      "assists": 108,
+      "kda": 3.142857142857143,
       "dailyScores": {
         "12.22": 1.0,
-        "12.24": 2.0
+        "12.24": 2.0,
+        "12.25": 0.0
       },
-      "activeDays": 2
+      "activeDays": 3
     },
     {
       "id": 8,
@@ -217,29 +223,30 @@ window.TOURNAMENT_DATA = {
       "shortName": "松鼠",
       "bio": "小田心中永远的8500男神，实际实力不清楚",
       "winRate": 1.0,
-      "prize": 254.0625,
+      "prize": 282.2916666666667,
       "sponsor": 0.0,
-      "profit": 254.0625,
-      "totalScore": 3.0,
-      "matchScore": 3.0,
+      "profit": 282.2916666666667,
+      "totalScore": 5.0,
+      "matchScore": 5.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 2,
-      "wins": 2,
+      "matches": 3,
+      "wins": 3,
       "losses": 0,
       "rampages": 0,
-      "doubles": 1,
-      "doubleSuccessRate": 1.0,
-      "scoreEfficiency": 1.5,
-      "kills": 23,
-      "deaths": 8,
-      "assists": 47,
-      "kda": 8.75,
+      "doubles": 2,
+      "doubleSuccessRate": 2.0,
+      "scoreEfficiency": 1.6666666666666667,
+      "kills": 26,
+      "deaths": 11,
+      "assists": 76,
+      "kda": 9.272727272727273,
       "dailyScores": {
         "12.22": 1.0,
-        "12.24": 2.0
+        "12.24": 2.0,
+        "12.25": 2.0
       },
-      "activeDays": 2
+      "activeDays": 3
     },
     {
       "id": 10,
@@ -247,30 +254,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "小王",
       "shortName": "小王",
       "bio": "皇太后，不要问，不要评价",
-      "winRate": 0.6666666666666666,
-      "prize": 169.375,
+      "winRate": 0.5,
+      "prize": 112.91666666666666,
       "sponsor": 305.0,
-      "profit": -135.625,
+      "profit": -192.08333333333334,
       "totalScore": 2.0,
       "matchScore": 2.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 3,
+      "matches": 4,
       "wins": 2,
-      "losses": 1,
+      "losses": 2,
       "rampages": 0,
       "doubles": 1,
       "doubleSuccessRate": 0.0,
-      "scoreEfficiency": 0.6666666666666666,
+      "scoreEfficiency": 0.5,
       "kills": 7,
-      "deaths": 28,
-      "assists": 29,
-      "kda": 1.2857142857142858,
+      "deaths": 37,
+      "assists": 37,
+      "kda": 1.1891891891891893,
       "dailyScores": {
         "12.22": 1.0,
-        "12.24": 1.0
+        "12.24": 1.0,
+        "12.25": 0.0
       },
-      "activeDays": 2
+      "activeDays": 3
     },
     {
       "id": 14,
@@ -278,30 +286,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "0.0",
       "shortName": "零点零",
       "bio": "冠绝水平，玩什么都恶心人",
-      "winRate": 0.6666666666666666,
+      "winRate": 0.6,
       "prize": 169.375,
       "sponsor": 0.0,
       "profit": 169.375,
-      "totalScore": 2.0,
-      "matchScore": 2.0,
+      "totalScore": 3.0,
+      "matchScore": 3.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 3,
-      "wins": 2,
-      "losses": 1,
+      "matches": 5,
+      "wins": 3,
+      "losses": 2,
       "rampages": 0,
       "doubles": 0,
       "doubleSuccessRate": 0.0,
-      "scoreEfficiency": 0.6666666666666666,
-      "kills": 22,
-      "deaths": 17,
-      "assists": 53,
-      "kda": 4.411764705882353,
+      "scoreEfficiency": 0.6,
+      "kills": 37,
+      "deaths": 27,
+      "assists": 88,
+      "kda": 4.62962962962963,
       "dailyScores": {
         "12.22": 1.0,
-        "12.24": 1.0
+        "12.24": 1.0,
+        "12.25": 1.0
       },
-      "activeDays": 2
+      "activeDays": 3
     },
     {
       "id": 24,
@@ -309,30 +318,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "阿太",
       "shortName": "阿太",
       "bio": "冠绝全能",
-      "winRate": 0.5,
-      "prize": 0.0,
+      "winRate": 0.3333333333333333,
+      "prize": -56.45833333333333,
       "sponsor": 0.0,
-      "profit": 0.0,
-      "totalScore": 0.0,
-      "matchScore": 0.0,
+      "profit": -56.45833333333333,
+      "totalScore": -1.0,
+      "matchScore": -1.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 4,
+      "matches": 6,
       "wins": 2,
-      "losses": 2,
+      "losses": 4,
       "rampages": 0,
-      "doubles": 2,
+      "doubles": 3,
       "doubleSuccessRate": 0.0,
-      "scoreEfficiency": 0.0,
-      "kills": 35,
-      "deaths": 24,
-      "assists": 59,
-      "kda": 3.9166666666666665,
+      "scoreEfficiency": -0.16666666666666666,
+      "kills": 47,
+      "deaths": 37,
+      "assists": 77,
+      "kda": 3.3513513513513513,
       "dailyScores": {
         "12.22": 1.0,
-        "12.24": -1.0
+        "12.24": -1.0,
+        "12.25": -1.0
       },
-      "activeDays": 2
+      "activeDays": 3
     },
     {
       "id": 1,
@@ -340,30 +350,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "junjun",
       "shortName": "junjun",
       "bio": "冠绝辅助，只打4/5",
-      "winRate": 0.0,
-      "prize": -84.6875,
+      "winRate": 0.3333333333333333,
+      "prize": -56.45833333333333,
       "sponsor": 0.0,
-      "profit": -84.6875,
+      "profit": -56.45833333333333,
       "totalScore": -1.0,
       "matchScore": -1.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 1,
-      "wins": 0,
-      "losses": 1,
+      "matches": 3,
+      "wins": 1,
+      "losses": 2,
       "rampages": 0,
-      "doubles": 1,
+      "doubles": 2,
       "doubleSuccessRate": 0.0,
-      "scoreEfficiency": -1.0,
-      "kills": 5,
-      "deaths": 13,
-      "assists": 35,
-      "kda": 3.076923076923077,
+      "scoreEfficiency": -0.3333333333333333,
+      "kills": 15,
+      "deaths": 21,
+      "assists": 60,
+      "kda": 3.5714285714285716,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": -1.0
+        "12.24": -1.0,
+        "12.25": 0.0
       },
-      "activeDays": 1
+      "activeDays": 2
     },
     {
       "id": 3,
@@ -392,7 +403,8 @@ window.TOURNAMENT_DATA = {
       "kda": 0.0,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 0
     },
@@ -423,7 +435,8 @@ window.TOURNAMENT_DATA = {
       "kda": 2.388888888888889,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 2
     },
@@ -441,22 +454,23 @@ window.TOURNAMENT_DATA = {
       "matchScore": 0.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 1,
+      "matches": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "rampages": 0,
       "doubles": 0,
       "doubleSuccessRate": 0.0,
       "scoreEfficiency": 0.0,
-      "kills": 2,
-      "deaths": 12,
-      "assists": 8,
-      "kda": 0.8333333333333334,
+      "kills": 3,
+      "deaths": 24,
+      "assists": 28,
+      "kda": 1.2916666666666667,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
-      "activeDays": 1
+      "activeDays": 2
     },
     {
       "id": 9,
@@ -485,7 +499,8 @@ window.TOURNAMENT_DATA = {
       "kda": 0.0,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 0
     },
@@ -493,9 +508,9 @@ window.TOURNAMENT_DATA = {
       "id": 13,
       "avatar": "assets/avatars/player_13.png",
       "wechatName": "LD",
-      "shortName": "吕达",
+      "shortName": "LD",
       "bio": "分段万古，实力超凡，酬勤",
-      "winRate": 0.5,
+      "winRate": 0.0,
       "prize": 0.0,
       "sponsor": 0.0,
       "profit": 0.0,
@@ -503,22 +518,23 @@ window.TOURNAMENT_DATA = {
       "matchScore": 0.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 2,
-      "wins": 1,
-      "losses": 1,
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
       "rampages": 0,
-      "doubles": 1,
+      "doubles": 0,
       "doubleSuccessRate": 0.0,
       "scoreEfficiency": 0.0,
-      "kills": 11,
-      "deaths": 20,
-      "assists": 28,
-      "kda": 1.95,
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0,
+      "kda": 0.0,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
-      "activeDays": 1
+      "activeDays": 0
     },
     {
       "id": 15,
@@ -547,7 +563,8 @@ window.TOURNAMENT_DATA = {
       "kda": 0.0,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 0
     },
@@ -557,30 +574,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "Reap",
       "shortName": "Reap",
       "bio": "超凡5 3/4/5",
-      "winRate": 0.5,
-      "prize": 0.0,
+      "winRate": 0.6666666666666666,
+      "prize": 112.91666666666666,
       "sponsor": 0.0,
-      "profit": 0.0,
-      "totalScore": 0.0,
-      "matchScore": 0.0,
+      "profit": 112.91666666666666,
+      "totalScore": 2.0,
+      "matchScore": 2.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 2,
-      "wins": 1,
+      "matches": 3,
+      "wins": 2,
       "losses": 1,
       "rampages": 0,
-      "doubles": 1,
-      "doubleSuccessRate": 0.0,
-      "scoreEfficiency": 0.0,
-      "kills": 13,
-      "deaths": 15,
-      "assists": 27,
-      "kda": 2.6666666666666665,
+      "doubles": 2,
+      "doubleSuccessRate": 1.0,
+      "scoreEfficiency": 0.6666666666666666,
+      "kills": 23,
+      "deaths": 21,
+      "assists": 41,
+      "kda": 3.0476190476190474,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 2.0
       },
-      "activeDays": 1
+      "activeDays": 2
     },
     {
       "id": 18,
@@ -609,7 +627,8 @@ window.TOURNAMENT_DATA = {
       "kda": 0.0,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 0
     },
@@ -640,7 +659,8 @@ window.TOURNAMENT_DATA = {
       "kda": 0.0,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 0
     },
@@ -650,30 +670,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "潘飞",
       "shortName": "潘飞",
       "bio": "带妹的王",
-      "winRate": 0.0,
-      "prize": 0.0,
+      "winRate": 1.0,
+      "prize": 112.91666666666666,
       "sponsor": 0.0,
-      "profit": 0.0,
-      "totalScore": 0.0,
-      "matchScore": 0.0,
+      "profit": 112.91666666666666,
+      "totalScore": 2.0,
+      "matchScore": 2.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 0,
-      "wins": 0,
+      "matches": 1,
+      "wins": 1,
       "losses": 0,
       "rampages": 0,
-      "doubles": 0,
-      "doubleSuccessRate": 0.0,
-      "scoreEfficiency": 0.0,
-      "kills": 0,
-      "deaths": 0,
-      "assists": 0,
-      "kda": 0.0,
+      "doubles": 1,
+      "doubleSuccessRate": 1.0,
+      "scoreEfficiency": 2.0,
+      "kills": 10,
+      "deaths": 7,
+      "assists": 16,
+      "kda": 3.7142857142857144,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 2.0
       },
-      "activeDays": 0
+      "activeDays": 1
     },
     {
       "id": 23,
@@ -702,7 +723,8 @@ window.TOURNAMENT_DATA = {
       "kda": 0.0,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 0
     },
@@ -712,30 +734,31 @@ window.TOURNAMENT_DATA = {
       "wechatName": "邪恶的偶像",
       "shortName": "偶像",
       "bio": "冠绝，爱打3，可以补位",
-      "winRate": 0.0,
-      "prize": -84.6875,
+      "winRate": 0.3333333333333333,
+      "prize": -56.45833333333333,
       "sponsor": 0.0,
-      "profit": -84.6875,
+      "profit": -56.45833333333333,
       "totalScore": -1.0,
       "matchScore": -1.0,
       "win4Plus1": 0.0,
       "lose4Plus1": 0.0,
-      "matches": 1,
-      "wins": 0,
-      "losses": 1,
+      "matches": 3,
+      "wins": 1,
+      "losses": 2,
       "rampages": 0,
-      "doubles": 1,
+      "doubles": 2,
       "doubleSuccessRate": 0.0,
-      "scoreEfficiency": -1.0,
-      "kills": 20,
-      "deaths": 11,
-      "assists": 11,
-      "kda": 2.8181818181818183,
+      "scoreEfficiency": -0.3333333333333333,
+      "kills": 34,
+      "deaths": 22,
+      "assists": 30,
+      "kda": 2.909090909090909,
       "dailyScores": {
         "12.22": 0.0,
-        "12.24": -1.0
+        "12.24": -1.0,
+        "12.25": 0.0
       },
-      "activeDays": 1
+      "activeDays": 2
     },
     {
       "id": 7,
@@ -744,9 +767,9 @@ window.TOURNAMENT_DATA = {
       "shortName": "啊se",
       "bio": "偷袭上冠绝的分奴3/4/5，绝活亚巴顿夜魔，龙骑已大成",
       "winRate": 0.0,
-      "prize": -84.6875,
+      "prize": -56.45833333333333,
       "sponsor": 0.0,
-      "profit": -84.6875,
+      "profit": -56.45833333333333,
       "totalScore": -1.0,
       "matchScore": -1.0,
       "win4Plus1": 0.0,
@@ -764,7 +787,8 @@ window.TOURNAMENT_DATA = {
       "kda": 2.0714285714285716,
       "dailyScores": {
         "12.22": -1.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 1
     },
@@ -775,9 +799,9 @@ window.TOURNAMENT_DATA = {
       "shortName": "野见愁",
       "bio": "8000分C，全都会，ban不完",
       "winRate": 0.0,
-      "prize": -84.6875,
+      "prize": -56.45833333333333,
       "sponsor": 0.0,
-      "profit": -84.6875,
+      "profit": -56.45833333333333,
       "totalScore": -1.0,
       "matchScore": -1.0,
       "win4Plus1": 0.0,
@@ -795,7 +819,8 @@ window.TOURNAMENT_DATA = {
       "kda": 3.2,
       "dailyScores": {
         "12.22": -1.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 1
     },
@@ -806,9 +831,9 @@ window.TOURNAMENT_DATA = {
       "shortName": "舅哥",
       "bio": "每日节奏S5第一个被淘汰的队伍中单，6000分+",
       "winRate": 0.0,
-      "prize": -84.6875,
+      "prize": -56.45833333333333,
       "sponsor": 0.0,
-      "profit": -84.6875,
+      "profit": -56.45833333333333,
       "totalScore": -1.0,
       "matchScore": -1.0,
       "win4Plus1": 0.0,
@@ -826,7 +851,8 @@ window.TOURNAMENT_DATA = {
       "kda": 0.9230769230769231,
       "dailyScores": {
         "12.22": -1.0,
-        "12.24": 0.0
+        "12.24": 0.0,
+        "12.25": 0.0
       },
       "activeDays": 1
     }
@@ -1587,22 +1613,6 @@ window.TOURNAMENT_DATA = {
           "rampages": 0
         },
         {
-          "name": "吕达",
-          "totalScore": 0.0,
-          "matchScore": 0.0,
-          "win4": 0.0,
-          "lose4": 0.0,
-          "matches": 2,
-          "wins": 1,
-          "losses": 1,
-          "doubles": 1,
-          "doubleWins": 0,
-          "kills": 11,
-          "deaths": 20,
-          "assists": 28,
-          "rampages": 0
-        },
-        {
           "name": "零点零",
           "totalScore": 1.0,
           "matchScore": 1.0,
@@ -1997,6 +2007,471 @@ window.TOURNAMENT_DATA = {
           "kills": 20,
           "deaths": 11,
           "assists": 11,
+          "rampages": 0
+        }
+      ]
+    },
+    {
+      "tabId": "00000a",
+      "dateLabel": "12.25",
+      "matchCount": 2,
+      "matches": [
+        {
+          "matchNo": 1,
+          "label": "场1",
+          "teamA": {
+            "name": "队伍A",
+            "result": "负",
+            "kills": 15,
+            "deaths": 40,
+            "assists": 37,
+            "players": [
+              {
+                "name": "junjun",
+                "result": "负",
+                "kills": 8,
+                "deaths": 4,
+                "assists": 7,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": true,
+                "finalScore": -1.0
+              },
+              {
+                "name": "lvlv",
+                "result": "负",
+                "kills": 2,
+                "deaths": 12,
+                "assists": 7,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": true,
+                "finalScore": -1.0
+              },
+              {
+                "name": "偶像",
+                "result": "负",
+                "kills": 1,
+                "deaths": 9,
+                "assists": 8,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": true,
+                "finalScore": -1.0
+              },
+              {
+                "name": "小王",
+                "result": "负",
+                "kills": 0,
+                "deaths": 9,
+                "assists": 8,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": false,
+                "finalScore": 0.0
+              },
+              {
+                "name": "阿太",
+                "result": "负",
+                "kills": 4,
+                "deaths": 6,
+                "assists": 7,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": true,
+                "finalScore": -1.0
+              }
+            ]
+          },
+          "teamB": {
+            "name": "队伍B",
+            "result": "胜",
+            "kills": 39,
+            "deaths": 17,
+            "assists": 95,
+            "players": [
+              {
+                "name": "零点零",
+                "result": "胜",
+                "kills": 10,
+                "deaths": 3,
+                "assists": 19,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": false,
+                "finalScore": 1.0
+              },
+              {
+                "name": "小田",
+                "result": "胜",
+                "kills": 7,
+                "deaths": 5,
+                "assists": 21,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": false,
+                "finalScore": 1.0
+              },
+              {
+                "name": "吕达",
+                "result": "胜",
+                "kills": 9,
+                "deaths": 4,
+                "assists": 16,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": false,
+                "finalScore": 1.0
+              },
+              {
+                "name": "松鼠",
+                "result": "胜",
+                "kills": 3,
+                "deaths": 3,
+                "assists": 29,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": true,
+                "finalScore": 2.0
+              },
+              {
+                "name": "神/番禺好",
+                "result": "胜",
+                "kills": 10,
+                "deaths": 2,
+                "assists": 10,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": true,
+                "finalScore": 2.0
+              }
+            ]
+          }
+        },
+        {
+          "matchNo": 2,
+          "label": "场2",
+          "teamA": {
+            "name": "队伍A",
+            "result": "负",
+            "kills": 26,
+            "deaths": 40,
+            "assists": 66,
+            "players": [
+              {
+                "name": "零点零",
+                "result": "负",
+                "kills": 5,
+                "deaths": 7,
+                "assists": 16,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": false,
+                "finalScore": 0.0
+              },
+              {
+                "name": "阿太",
+                "result": "负",
+                "kills": 8,
+                "deaths": 7,
+                "assists": 11,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": false,
+                "finalScore": 0.0
+              },
+              {
+                "name": "PP/Pengpeng",
+                "result": "负",
+                "kills": 1,
+                "deaths": 12,
+                "assists": 20,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": false,
+                "finalScore": 0.0
+              },
+              {
+                "name": "小田",
+                "result": "负",
+                "kills": 4,
+                "deaths": 10,
+                "assists": 15,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": true,
+                "finalScore": -1.0
+              },
+              {
+                "name": "神/番禺好",
+                "result": "负",
+                "kills": 8,
+                "deaths": 4,
+                "assists": 4,
+                "rampage": 0,
+                "baseScore": 0.0,
+                "isDouble": false,
+                "finalScore": 0.0
+              }
+            ]
+          },
+          "teamB": {
+            "name": "队伍B",
+            "result": "胜",
+            "kills": 40,
+            "deaths": 27,
+            "assists": 81,
+            "players": [
+              {
+                "name": "潘飞",
+                "result": "胜",
+                "kills": 10,
+                "deaths": 7,
+                "assists": 16,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": true,
+                "finalScore": 2.0
+              },
+              {
+                "name": "偶像",
+                "result": "胜",
+                "kills": 13,
+                "deaths": 2,
+                "assists": 11,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": false,
+                "finalScore": 1.0
+              },
+              {
+                "name": "Reap",
+                "result": "胜",
+                "kills": 10,
+                "deaths": 6,
+                "assists": 14,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": true,
+                "finalScore": 2.0
+              },
+              {
+                "name": "lvlv",
+                "result": "胜",
+                "kills": 5,
+                "deaths": 8,
+                "assists": 22,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": false,
+                "finalScore": 1.0
+              },
+              {
+                "name": "junjun",
+                "result": "胜",
+                "kills": 2,
+                "deaths": 4,
+                "assists": 18,
+                "rampage": 0,
+                "baseScore": 1.0,
+                "isDouble": false,
+                "finalScore": 1.0
+              }
+            ]
+          }
+        }
+      ],
+      "summary": [
+        {
+          "name": "junjun",
+          "totalScore": 0.0,
+          "matchScore": 0.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "doubles": 1,
+          "doubleWins": 0,
+          "kills": 10,
+          "deaths": 8,
+          "assists": 25,
+          "rampages": 0
+        },
+        {
+          "name": "小田",
+          "totalScore": 0.0,
+          "matchScore": 0.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "doubles": 1,
+          "doubleWins": 0,
+          "kills": 11,
+          "deaths": 15,
+          "assists": 36,
+          "rampages": 0
+        },
+        {
+          "name": "lvlv",
+          "totalScore": 0.0,
+          "matchScore": 0.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "doubles": 1,
+          "doubleWins": 0,
+          "kills": 7,
+          "deaths": 20,
+          "assists": 29,
+          "rampages": 0
+        },
+        {
+          "name": "PP/Pengpeng",
+          "totalScore": 0.0,
+          "matchScore": 0.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 1,
+          "wins": 0,
+          "losses": 1,
+          "doubles": 0,
+          "doubleWins": 0,
+          "kills": 1,
+          "deaths": 12,
+          "assists": 20,
+          "rampages": 0
+        },
+        {
+          "name": "松鼠",
+          "totalScore": 2.0,
+          "matchScore": 2.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "doubles": 1,
+          "doubleWins": 1,
+          "kills": 3,
+          "deaths": 3,
+          "assists": 29,
+          "rampages": 0
+        },
+        {
+          "name": "小王",
+          "totalScore": 0.0,
+          "matchScore": 0.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 1,
+          "wins": 0,
+          "losses": 1,
+          "doubles": 0,
+          "doubleWins": 0,
+          "kills": 0,
+          "deaths": 9,
+          "assists": 8,
+          "rampages": 0
+        },
+        {
+          "name": "神/番禺好",
+          "totalScore": 2.0,
+          "matchScore": 2.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "doubles": 1,
+          "doubleWins": 1,
+          "kills": 18,
+          "deaths": 6,
+          "assists": 14,
+          "rampages": 0
+        },
+        {
+          "name": "零点零",
+          "totalScore": 1.0,
+          "matchScore": 1.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "doubles": 0,
+          "doubleWins": 0,
+          "kills": 15,
+          "deaths": 10,
+          "assists": 35,
+          "rampages": 0
+        },
+        {
+          "name": "Reap",
+          "totalScore": 2.0,
+          "matchScore": 2.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "doubles": 1,
+          "doubleWins": 1,
+          "kills": 10,
+          "deaths": 6,
+          "assists": 14,
+          "rampages": 0
+        },
+        {
+          "name": "潘飞",
+          "totalScore": 2.0,
+          "matchScore": 2.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "doubles": 1,
+          "doubleWins": 1,
+          "kills": 10,
+          "deaths": 7,
+          "assists": 16,
+          "rampages": 0
+        },
+        {
+          "name": "阿太",
+          "totalScore": -1.0,
+          "matchScore": -1.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 2,
+          "wins": 0,
+          "losses": 2,
+          "doubles": 1,
+          "doubleWins": 0,
+          "kills": 12,
+          "deaths": 13,
+          "assists": 18,
+          "rampages": 0
+        },
+        {
+          "name": "偶像",
+          "totalScore": 0.0,
+          "matchScore": 0.0,
+          "win4": 0.0,
+          "lose4": 0.0,
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "doubles": 1,
+          "doubleWins": 0,
+          "kills": 14,
+          "deaths": 11,
+          "assists": 19,
           "rampages": 0
         }
       ]
